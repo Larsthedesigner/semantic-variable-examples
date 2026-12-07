@@ -16,8 +16,7 @@
     "storybook": "pnpm --filter @svx/react storybook",
     "build:storybook": "turbo run build:storybook",
     "changeset": "changeset",
-    "version-packages": "changeset version",
-    "release": "turbo run build && changeset publish"
+    "version-packages": "changeset version"
   },
   "devDependencies": {
     "@changesets/cli": "^2.27.11",
