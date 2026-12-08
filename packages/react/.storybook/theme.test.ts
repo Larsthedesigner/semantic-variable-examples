@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import portableTokens from '../../tokens/dist/css/index.css?raw';
+import portableTokens from '@svx/tokens/css/index.css?raw';
 import { GLOBALS_UPDATED, SET_GLOBALS } from 'storybook/internal/core-events';
 import { themes } from 'storybook/theming';
 

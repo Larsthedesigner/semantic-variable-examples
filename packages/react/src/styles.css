@@ -1,6 +1,6 @@
 /* Public stylesheet entry: tokens first, then component styles in source order. */
-@import '@svx/tokens/dist/css/index.css';
-@import '@svx/tokens/dist/css/layout-queries.css';
+@import '@svx/tokens/css/index.css';
+@import '@svx/tokens/css/layout-queries.css';
 @import '@fontsource-variable/inter';
 @import './card/card.css';
 @import './layout/layout.css';
