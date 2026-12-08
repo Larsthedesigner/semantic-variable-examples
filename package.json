@@ -14,13 +14,15 @@
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
     "storybook": "pnpm --filter @svx/react storybook",
-    "build:storybook": "turbo run build:storybook",
-    "changeset": "changeset",
-    "version-packages": "changeset version"
+    "build:storybook": "turbo run build:storybook"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.27.11",
     "turbo": "^2.3.3",
     "typescript": "^5.7.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "nwsapi": "^2.2.28"
+    }
   }
 }

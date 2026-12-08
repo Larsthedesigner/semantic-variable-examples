@@ -4,7 +4,7 @@ import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { Container, Grid, Inline, Stack, layoutBreakpoints, layoutGaps } from './layout';
 import { primitiveTokens, tokenCatalog } from '../tokens/token-catalog';
-import queries from '../../../tokens/dist/css/layout-queries.css?raw';
+import queries from '@svx/tokens/css/layout-queries.css?raw';
 import querySource from '../../../tokens/src/layout-queries.css?raw';
 
 describe('Layout foundations', () => {

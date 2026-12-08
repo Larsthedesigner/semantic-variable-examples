@@ -1,5 +1,10 @@
 # Semantic Variable Examples
 
+> **Curated snapshot.** This repository is a curated, read-only public snapshot of a
+> released version of the design system (currently `0.2.0`; see
+> [`PUBLIC_SNAPSHOT.json`](PUBLIC_SNAPSHOT.json)). Development and issue tracking happen
+> upstream. The `@svx/*` packages are marked private and are not published to npm.
+
 A small, real reference implementation of a two-tier design token
 architecture — **primitives → semantics** — with a multi-platform build
 (CSS custom properties, JSON, Kotlin/Jetpack Compose, Swift), semantic

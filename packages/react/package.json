@@ -1,6 +1,7 @@
 {
   "name": "@svx/react",
-  "version": "0.1.0",
+  "private": true,
+  "version": "0.2.0",
   "description": "ShadCN-style polymorphic React components built on @svx/tokens.",
   "license": "MIT",
   "type": "module",
@@ -14,7 +15,8 @@
       "require": "./dist/index.cjs"
     },
     "./styles.css": "./dist/styles.css",
-    "./material-symbols.css": "./dist/material-symbols.css"
+    "./material-symbols.css": "./dist/material-symbols.css",
+    "./package.json": "./package.json"
   },
   "files": [
     "dist"

@@ -3,10 +3,10 @@ import { primitiveTokens, tokenCatalog, tokenUsage } from './token-catalog';
 import semanticSource from '../../../tokens/src/semantic.css?raw';
 import buttonStyles from '../button/button.css?raw';
 import switchStyles from '../switch/switch.css?raw';
-import cssBundle from '../../../tokens/dist/css/index.css?raw';
-import jsonBundle from '../../../tokens/dist/json/tokens.flat.json?raw';
-import composeSource from '../../../tokens/dist/compose/SvxTokens.kt?raw';
-import swiftSource from '../../../tokens/dist/swift/SvxTokens.swift?raw';
+import cssBundle from '@svx/tokens/css/index.css?raw';
+import jsonBundle from '@svx/tokens/json/tokens.flat.json?raw';
+import composeSource from '@svx/tokens/compose/SvxTokens.kt?raw';
+import swiftSource from '@svx/tokens/swift/SvxTokens.swift?raw';
 
 const exportedJson = JSON.parse(jsonBundle) as {
   light: Record<string, string>;

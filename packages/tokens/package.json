@@ -1,16 +1,28 @@
 {
   "name": "@svx/tokens",
-  "version": "0.1.0",
+  "private": true,
+  "version": "0.2.0",
   "description": "Two-tier (primitive -> semantic) design tokens authored as CSS custom properties, built to a portable CSS bundle, JSON, Kotlin (Jetpack Compose), and Swift.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/json/tokens.json",
+  "exports": {
+    ".": "./dist/json/tokens.json",
+    "./css/index.css": "./dist/css/index.css",
+    "./css/layout-queries.css": "./dist/css/layout-queries.css",
+    "./json/tokens.json": "./dist/json/tokens.json",
+    "./json/tokens.flat.json": "./dist/json/tokens.flat.json",
+    "./swift/SvxTokens.swift": "./dist/swift/SvxTokens.swift",
+    "./compose/SvxTokens.kt": "./dist/compose/SvxTokens.kt",
+    "./package.json": "./package.json"
+  },
   "files": [
     "dist",
     "src"
   ],
   "scripts": {
     "build": "node build-tokens.mjs",
+    "test": "node --test test/exports.test.mjs",
     "clean": "rimraf dist",
     "lint": "echo \"no lint configured for tokens\" && exit 0",
     "typecheck": "echo \"no typecheck configured for tokens\" && exit 0"
